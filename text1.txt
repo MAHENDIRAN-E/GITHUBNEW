@@ -1,1 +1,2 @@
-poda dei
+creates text1.txt file
+git 
